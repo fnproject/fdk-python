@@ -1,6 +1,11 @@
 CHANGES
 =======
 
+0.1.134
+------
+
+* FDK Python: 0.1.134 version release
+
 0.1.133
 ------
 
